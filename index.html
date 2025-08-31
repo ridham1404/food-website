@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swagat Restaurant - Authentic Indian Cuisine in Ahmedabad</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🍛</span>
+                <h1>Swagat Restaurant</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Swagat</h1>
+            <p class="hero-subtitle">Authentic Indian Cuisine in the Heart of Ahmedabad</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('menu')">View Menu</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('contact')">Visit Us</button>
+            </div>
+            <div class="rating">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <span>4.8/5 Rating</span>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="spice-circle"></div>
+            <div class="spice-circle"></div>
+            <div class="spice-circle"></div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Swagat?</h2>
+                <p>Experience the finest Indian cuisine with our commitment to quality and tradition</p>
+            </div>
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <div class="specialty-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Traditional Recipes</h3>
+                    <p>Authentic family recipes passed down generations</p>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Daily sourced fresh vegetables and spices</p>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Expert Chefs</h3>
+                    <p>Experienced chefs with 15+ years expertise</p>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Hygienic Kitchen</h3>
+                    <p>Maintained to highest cleanliness standards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Menu</h2>
+                <p>Discover the rich flavors of authentic Indian cuisine, prepared with love and traditional recipes</p>
+            </div>
+            
+            <div class="menu-categories">
+                <!-- Appetizers -->
+                <div class="menu-category">
+                    <h3 class="category-title">Appetizers</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-icon">🥟</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Samosa</h4>
+                                    <span class="price">₹40</span>
+                                </div>
+                                <p>Crispy triangular pastry filled with spiced potatoes</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🧀</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Paneer Tikka</h4>
+                                    <span class="price">₹180</span>
+                                </div>
+                                <p>Grilled cottage cheese cubes with aromatic spices</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🥔</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Aloo Tikki</h4>
+                                    <span class="price">₹60</span>
+                                </div>
+                                <p>Golden potato patties served with chutneys</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-category">
+                    <h3 class="category-title">Main Course</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-icon">🍗</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Butter Chicken</h4>
+                                    <span class="price">₹280</span>
+                                </div>
+                                <p>Creamy tomato-based curry with tender chicken</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🍲</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Dal Makhani</h4>
+                                    <span class="price">₹220</span>
+                                </div>
+                                <p>Rich black lentils cooked in butter and cream</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🍚</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Biryani</h4>
+                                    <span class="price">₹320</span>
+                                </div>
+                                <p>Fragrant basmati rice with spiced meat/vegetables</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🥬</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Palak Paneer</h4>
+                                    <span class="price">₹240</span>
+                                </div>
+                                <p>Fresh spinach curry with cottage cheese</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breads -->
+                <div class="menu-category">
+                    <h3 class="category-title">Breads</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-icon">🥖</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Butter Naan</h4>
+                                    <span class="price">₹60</span>
+                                </div>
+                                <p>Soft leavened bread brushed with butter</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🧄</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Garlic Naan</h4>
+                                    <span class="price">₹80</span>
+                                </div>
+                                <p>Naan bread topped with fresh garlic</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🫓</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Tandoori Roti</h4>
+                                    <span class="price">₹40</span>
+                                </div>
+                                <p>Whole wheat bread baked in tandoor</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-category">
+                    <h3 class="category-title">Desserts</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-icon">🍯</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Gulab Jamun</h4>
+                                    <span class="price">₹120</span>
+                                </div>
+                                <p>Sweet milk dumplings in sugar syrup</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🍦</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Kulfi</h4>
+                                    <span class="price">₹100</span>
+                                </div>
+                                <p>Traditional Indian ice cream with cardamom</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-icon">🥛</div>
+                            <div class="item-details">
+                                <div class="item-header">
+                                    <h4>Ras Malai</h4>
+                                    <span class="price">₹140</span>
+                                </div>
+                                <p>Soft cheese balls in sweetened milk</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Swagat Restaurant</h2>
+                    <p>Since 1995, Swagat Restaurant has been serving the authentic flavors of India to the beautiful city of Ahmedabad. Located in the heart of Nikol, we take pride in offering traditional recipes that have been passed down through generations.</p>
+                    <p>Our master chefs use only the finest ingredients and traditional cooking methods to create dishes that transport you to the vibrant streets of India. Every meal is prepared with love, care, and the authentic spices that make Indian cuisine so special.</p>
+                    <p>From our famous biryanis to our creamy curries, every dish tells a story of rich culinary heritage and passionate cooking.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stats-card">
+                        <div class="stats-icon">🍽️</div>
+                        <h3>28+ Years of Excellence</h3>
+                        <p>Serving delicious, authentic Indian cuisine to thousands of satisfied customers</p>
+                        <div class="stats-numbers">
+                            <div class="stat">
+                                <span class="number">10k+</span>
+                                <span class="label">Happy Customers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">50+</span>
+                                <span class="label">Menu Items</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">4.8</span>
+                                <span class="label">Star Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit Us</h2>
+                <p>Come and experience the authentic taste of India at our restaurant in Nikol, Ahmedabad</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>123 Main Road, Nikol,<br>Ahmedabad, Gujarat 382350<br>India</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Contact</h3>
+                        <p>Phone: +91 98765 43210<br>Email: info@swagatrestaurant.com<br>WhatsApp: +91 98765 43210</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Hours</h3>
+                        <div class="hours">
+                            <div class="hour-row">
+                                <span>Monday - Friday:</span>
+                                <span>11:00 AM - 10:30 PM</span>
+                            </div>
+                            <div class="hour-row">
+                                <span>Saturday - Sunday:</span>
+                                <span>11:00 AM - 11:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-section">
+                    <div class="map-card">
+                        <h3>Find Us on Map</h3>
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Interactive Map</p>
+                            <small>Nikol, Ahmedabad</small>
+                        </div>
+                        <button class="btn btn-primary" onclick="openGoogleMaps()">Open in Google Maps</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <span class="brand-icon">🍛</span>
+                        <h3>Swagat Restaurant</h3>
+                    </div>
+                    <p>Authentic Indian cuisine serving Ahmedabad since 1995. Experience the true taste of India.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+                        <li><a href="#menu" onclick="scrollToSection('menu')">Menu</a></li>
+                        <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+                        <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="footer-contact">
+                        <p>📍 Nikol, Ahmedabad</p>
+                        <p>📞 +91 98765 43210</p>
+                        <p>✉️ info@swagatrestaurant.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Swagat Restaurant. All rights reserved. Made with ❤️ in Ahmedabad.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Call Button -->
+    <div class="floating-btn" id="floatingBtn">
+        <a href="tel:+919876543210">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
